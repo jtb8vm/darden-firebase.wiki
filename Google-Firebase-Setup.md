@@ -1,18 +1,16 @@
-Welcome to the wiki for setting up Google Firebase. Google Firebase is an example of Infrastructure As a Service, where Google manages all of your cloud infrastructure for web-mobile apps so that you don't have to. Other examples include Amazon AWS and Microsoft Azure, where these companies host all of your servers and databases externally at a price. The great thing about using these services is that most of the time, there are tools you can use to get up and running quickly. One major downside is the associated cost. Thankfully, for our purposes we can stick to Google's free tools in order to demonstrate how one would handle creating, managing, and authenticating users. In this tutorial, we will simply be setting up our Google Firebase application using Google's Firebase Console. 
+Welcome to the wiki for setting up Google Firebase. Google Firebase is an example of Infrastructure As a Service, where Google manages all of your cloud infrastructure for web-mobile apps so that you don't have to. Other examples include Amazon AWS and Microsoft Azure, where these companies host all of your servers and databases externally at a price. The great thing about using these services is that most of the time, there are tools you can use to get up and running quickly. One major downside is the associated cost. Thankfully, for our purposes we can stick to Google's free tools in order to easily demonstrate how one would handle creating, managing, and authenticating users. In this tutorial, we will simply be setting up our Google Firebase application using Google's Firebase Console. Follows Google Firebase documentation for [user management and authentication](https://firebase.google.com/docs/auth).
 
 **Prerequisites**:
 - You need a valid Google login to use Firebase.
 
 ### Overview
 
-Steps for setting up Google Firebase for [user management and authentication](https://firebase.google.com/docs/auth):
-
 **Server Side** in Google Firebase (no code required!)
 - Create a server-side application (this is your "backend" used to keep track of and authenticate users).
 - Add Google Firebase's pre-built user authentication to this backend application.
 
-**Client side**
-- Attempt to authenticate user within JSFiddle (TODO: add link)
+**Client side** in JSFiddle (or wherever, really)
+- Authenticate the user with email / password.
 
 ---
 ### Server side (Google Firebase)
@@ -29,6 +27,10 @@ Steps for setting up Google Firebase for [user management and authentication](ht
 - Now we want to Enable Email / Password login to our Google Firebase account. Once we enable this, we allow authentication against our registry of verified users.
 
 ![](https://user-images.githubusercontent.com/9642167/37613516-95855092-2b7e-11e8-94dd-6225edb92201.png)
+- At this point, we can add users to our application's built-in, Google-maintained database. Go ahead and add a user for yourself, using the your email and a unique password.
+
+![](https://user-images.githubusercontent.com/9642167/37614016-ea7cf324-2b7f-11e8-8258-8a4d8a7cd151.png)
+- We now have everything we need to test out authentication. Just to recap, we created an application in Google's Firebase Cloud Infrastructure and added user authentication by email/password. Then, we created a user for ourselves to test that this authentication actually works. Next, we will need to connect to this application from our client-side code in JSFiddle.
 ---
 ### Client side code
 ---
