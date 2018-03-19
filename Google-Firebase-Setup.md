@@ -34,6 +34,7 @@ Welcome to the wiki for setting up Google Firebase. Google Firebase is an exampl
 ---
 ### Client side code
 ---
+Follows [this guide](https://firebase.google.com/docs/auth/web/password-auth) from Firebase. 
 
 In order to test our new login system, we need to configure our "client-side" code to work with our "server-side" application. The Client side includes any web or mobile interface serving as an entry-point into our application, often called the "front-end". In order to use Google Firebase from our own custom front-end, we need to grab a couple keys (passwords) from our Google Firebase application. Go ahead and navigate back to the Google Firebase Console, and click the gear icon to navigate to the project settings (see below):
 
