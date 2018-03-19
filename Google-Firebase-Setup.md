@@ -64,3 +64,16 @@ NOTE: replace only what's in <>, and keep the quotations
   firebase.initializeApp(config);
 </script>
 ```
+So once we have these scripts properly configured, we should be able to simply invoke this JS function:
+
+```
+firebase.auth().signInWithEmailAndPassword(email, password).catch(function(error) {
+  // Handle Errors here.
+  var errorCode = error.code;
+  var errorMessage = error.message;
+  // ...
+});
+```
+
+This will be the next step, to ensure that we can call this function from a login screen. 
+
