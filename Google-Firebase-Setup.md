@@ -1,10 +1,15 @@
 Welcome to the wiki for setting up Google Firebase. Google Firebase is an example of Infrastructure As a Service, where Google manages all of your cloud infrastructure for web-mobile apps so that you don't have to. Other examples include Amazon AWS and Microsoft Azure, where these companies host all of your servers and databases externally at a price. The great thing about using these services is that most of the time, there are tools you can use to get up and running quickly. One major downside is the associated cost. Thankfully, for our purposes we can stick to Google's free tools in order to demonstrate how one would handle creating, managing, and authenticating users. In this tutorial, we will simply be setting up our Google Firebase application using Google's Firebase Console. 
 
-The steps for setting up Google Firebase for [user management and authentication](https://firebase.google.com/docs/auth) are as follows:
+**Prerequisites**:
+- You need a valid Google login to use Firebase.
+
+### Overview
+
+Steps for setting up Google Firebase for [user management and authentication](https://firebase.google.com/docs/auth):
 
 **Server Side** in Google Firebase (no code required!)
-- Create server-side application (this is your "backend" used to keep track of and authenticate users)
-- Add Google Firebase's pre-built user authentication to this backend application
+- Create a server-side application (this is your "backend" used to keep track of and authenticate users).
+- Add Google Firebase's pre-built user authentication to this backend application.
 
 **Client side**
 - Attempt to authenticate user within JSFiddle (TODO: add link)
@@ -13,8 +18,17 @@ The steps for setting up Google Firebase for [user management and authentication
 ### Server side (Google Firebase)
 ---
 - To get started visit [Google Firebase Console](https://console.firebase.google.com/).
-- Once you are logged in with a valid Google account, Create a new project and give it a title.
 
+![](https://user-images.githubusercontent.com/9642167/37612700-4e68855a-2b7c-11e8-987e-6f55210614dc.png)
+- Once you are logged in with a valid Google account, Create a new project and give it a title. Click "Create Project".
+
+![](https://user-images.githubusercontent.com/9642167/37612939-0c6c29bc-2b7d-11e8-86a8-0b54820f36c8.png)
+- Go ahead and select "Authentication" on the left sidebar underneath "Develop" (pictured below). Once you're here, select "Set up Sign-In Method".
+
+![](https://user-images.githubusercontent.com/9642167/37613082-754bb5ec-2b7d-11e8-962d-ac4213a93305.png)
+- Now we want to Enable Email / Password login to our Google Firebase account. Once we enable this, we allow authentication against our registry of verified users.
+
+![](https://user-images.githubusercontent.com/9642167/37613516-95855092-2b7e-11e8-94dd-6225edb92201.png)
 ---
 ### Client side code
 ---
