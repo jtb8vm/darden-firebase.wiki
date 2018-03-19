@@ -34,15 +34,23 @@ Welcome to the wiki for setting up Google Firebase. Google Firebase is an exampl
 ---
 ### Client side code
 ---
-Grabbing some code snippets here for future use:
 
-We will need two script references for the firebase-app and firebase-auth tools. Used to configure the Firebase JS SDK.
+In order to test our new login system, we need to configure our "client-side" code to work with our "server-side" application. The Client side includes any web or mobile interface serving as an entry-point into our application, often called the "front-end". In order to use Google Firebase from our own custom front-end, we need to grab a couple keys (passwords) from our Google Firebase application. Go ahead and navigate back to the Google Firebase Console, and click the gear icon to navigate to the project settings (see below):
+
+![](https://user-images.githubusercontent.com/9642167/37614731-e12f87b2-2b81-11e8-81f5-27886be1585b.png)
+
+You will need your project's web API-KEY as well as the PROJECT-ID. Copy these into a secure location, or keep the window open as we configure the front-end code.
+
+_Instructor/TA's Only_: We will need two script references for the firebase-app and firebase-auth tools. These are used to configure the Firebase JS SDK.
 "You can reduce the amount of code your app uses by just including the features you need. The individually installable components are:
 
 - firebase-app - The core firebase client (required).
 - firebase-auth - Firebase Authentication (optional).
 "
 
+We need to ensure that these scripts are included in the JSFiddle:
+
+NOTE: replace only what's in <>, and keep the quotations
 ```
 <script src="https://www.gstatic.com/firebasejs/4.10.1/firebase-app.js"></script>
 <script src="https://www.gstatic.com/firebasejs/4.10.1/firebase-auth.js"></script>
