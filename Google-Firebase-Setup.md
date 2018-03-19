@@ -4,7 +4,7 @@ The steps for setting up Google Firebase for [user management and authentication
 
 **Server Side** in Google Firebase (no code required!)
 - Create server-side application (this is your "backend" used to keep track of and authenticate users)
-- Add Google Firebase's pre-built user authentication to this backen application
+- Add Google Firebase's pre-built user authentication to this backend application
 
 **Client side**
 - Attempt to authenticate user within JSFiddle (TODO: add link)
@@ -20,19 +20,23 @@ The steps for setting up Google Firebase for [user management and authentication
 ---
 Grabbing some code snippets here for future use:
 
+We will need two script references for the firebase-app and firebase-auth tools. Used to configure the Firebase JS SDK.
+"You can reduce the amount of code your app uses by just including the features you need. The individually installable components are:
+
+- firebase-app - The core firebase client (required).
+- firebase-auth - Firebase Authentication (optional).
+"
+
 ```
-<script src="https://www.gstatic.com/firebasejs/4.10.1/firebase.js"></script>
+<script src="https://www.gstatic.com/firebasejs/4.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/4.10.1/firebase-auth.js"></script>
 <script>
   // Initialize Firebase
-  // TODO: Replace with your project's customized code snippet
+  // TODO: Replace with your project's API_KEY and PROJECT_ID
   var config = {
     apiKey: "<API_KEY>",
     authDomain: "<PROJECT_ID>.firebaseapp.com",
-    databaseURL: "https://<DATABASE_NAME>.firebaseio.com",
-    storageBucket: "<BUCKET>.appspot.com",
-    messagingSenderId: "<SENDER_ID>",
   };
   firebase.initializeApp(config);
 </script>
 ```
-
